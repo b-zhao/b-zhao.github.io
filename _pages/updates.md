@@ -8,6 +8,8 @@ author_profile: true
 Updates
 ======
 
+2026-08 We are organizing the [Workshop on Neural Network Artifacts as a New Data Modality](https://artifactsasdata.org) at NeurIPS 2026. Join us in Paris!
+
 2026-06 Joined the [Geometric Machine Learning Group](https://weber.seas.harvard.edu) at Harvard University as a postdoc!
 
 2026-05 Two papers accepted at ICML 2026: <br>

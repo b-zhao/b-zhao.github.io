@@ -18,7 +18,7 @@ I am interested in mathematical structures in deep learning. My research focuses
 <h3 style="color:gray;"> Conference </h3>
 
 * **Emergence of Hierarchical Emotion Organization in Large Language Models** <br>
-<u>Bo Zhao</u>\*, Maya Okawa\*, Eric J. Bigelow, Rose Yu, Tomer Ullman, Ekdeep Singh Lubana, Hidenori Tanaka <br>
+Maya Okawa\*, <u>Bo Zhao</u>\*, Eric J. Bigelow, Rose Yu, Tomer Ullman, Ekdeep Singh Lubana, Hidenori Tanaka <br>
 *International Conference on Machine Learning (ICML)*, 2026 <br>
 [[arXiv]](https://arxiv.org/abs/2507.10599)
 [[blog]](https://b-zhao.github.io/blog/hierarchical-emotion-in-llm)
@@ -103,7 +103,7 @@ Gregory A. Fields, Samuel F. Cieszynski, <u>Bo Zhao</u>, Kidan A. Tadesse,  Moha
 * **Symmetry in Neural Networks** <br>
 <u>Bo Zhao</u><br>
 *University of California San Diego*, 2026<br>
-[[pdf]](https://b-zhao.github.io/files/Dissertation.pdf)
+[[pdf]](https://escholarship.org/uc/item/08r3s7dc)
 
 
 <h3 style="color:gray;"> Selected preprints and workshops </h3>
@@ -158,6 +158,8 @@ Symmetries, Flat Minima, and the Conserved Quantities of Gradient Flow
 
 ## Academic Service
 
+* Organizer, [Workshop on Neural Network Artifacts as a New Data Modality](https://artifactsasdata.org) at NeurIPS 2026
+
 * Organizer, [Workshop on Unifying Representations in Neural Models (UniReps)](https://unireps.org/2025/) at NeurIPS 2025
 
 * Organizer, [Workshop on Weight Space Learning](https://weight-space-learning.github.io/) at ICLR 2025
@@ -180,11 +182,11 @@ Symmetries, Flat Minima, and the Conserved Quantities of Gradient Flow
 
 ## Honors and Awards
 
-* Rising Stars in EECS, MIT and Boston University, 2025
+* [Rising Stars in EECS](https://risingstars-eecs.mit.edu/participants/bo-zhao/), MIT and Boston University, 2025
 
-* Rising Stars in Data Science, Stanford University, 2025
+* [Rising Stars in Data Science](https://datascience.stanford.edu/programs/rising-stars-data-science/2025-rising-stars-cohort), Stanford University, 2025
 
-* NVIDIA Graduate Fellowship finalist, 2025
+* [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships/2025) finalist, 2025
 
 * Qualcomm Innovation Fellowship finalist, 2024
 
