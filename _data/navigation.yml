@@ -18,6 +18,9 @@ main:
   - title: "Updates"
     url: /updates
 
+  - title: "Prospective Students"
+    url: /prospective-students
+
   - title: "CV"
     url: https://b-zhao.github.io/files/Bo_Zhao_CV.pdf
 

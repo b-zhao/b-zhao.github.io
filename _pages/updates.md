@@ -8,6 +8,8 @@ author_profile: true
 Updates
 ======
 
+2026-10 Upcoming talk at SIAM Conference on Mathematics of Data Science, Minisymposium on Geometric and Algebraic Foundations of Deep Learning, Salt Lake City, Nov. 18, 2026.
+
 2026-08 We are organizing the [Workshop on Neural Network Artifacts as a New Data Modality](https://artifactsasdata.org) at NeurIPS 2026. Join us in Paris!
 
 2026-06 Joined the [Geometric Machine Learning Group](https://weber.seas.harvard.edu) at Harvard University as a postdoc!
