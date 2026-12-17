@@ -8,13 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher in the [Geometric Machine Learning Group](https://weber.seas.harvard.edu) at Harvard University, working with [Melanie Weber](https://melanie-weber.com/). I will join the [Department of Computer Science](https://www.cs.cityu.edu.hk) at the [City University of Hong Kong](https://www.cityu.edu.hk) as an assistant professor in Summer 2027. I received my PhD in computer science from the [University of California, San Diego](https://www.ucsd.edu), advised by [Rose Yu](https://roseyu.com). I received my master's degree in computer science from [Georgia Institute of Technology](https://www.gatech.edu), and bachelor's degrees in computer science and physics from the [University of Illinois at Urbana-Champaign](https://illinois.edu). 
+I am a postdoctoral researcher in the [Geometric Machine Learning Group](https://weber.seas.harvard.edu) at Harvard University, working with [Melanie Weber](https://melanie-weber.com/). I will join the [Department of Computer Science](https://www.cs.cityu.edu.hk) at the [City University of Hong Kong](https://www.cityu.edu.hk) as an assistant professor in 2027. I received my PhD in computer science from the [University of California, San Diego](https://www.ucsd.edu), advised by [Rose Yu](https://roseyu.com). I received my master's degree in computer science from [Georgia Institute of Technology](https://www.gatech.edu), and bachelor's degrees in computer science and physics from the [University of Illinois at Urbana-Champaign](https://illinois.edu). 
 
-I am interested in mathematical structures in deep learning, especially symmetry and geometry in neural networks. I explore how these structures shape the ways models learn and represent information, and develop reliable methods for comparing, interpreting, and modifying models. 
+I am interested in mathematical structures in deep learning, especially symmetry and geometry in neural networks. I explore how these structures shape the ways models learn and represent information, and develop reliable methods for comparing, interpreting, and modifying models. For an introduction, see our TMLR survey paper, [Symmetry in Neural Network Parameter Spaces](https://www.arxiv.org/abs/2506.13018).
 
-For an introduction to the symmetry side of this work, see our TMLR survey, [Symmetry in Neural Network Parameter Spaces](https://www.arxiv.org/abs/2506.13018).
-
-**I am recruiting 1-2 PhD students at the City University of Hong Kong to start in Fall 2027.** Please see [Prospective Students](/prospective-students) for how to get in touch.
+**I am recruiting PhD students at the City University of Hong Kong to start in Fall 2027.** Please see [Prospective Students](/prospective-students) for how to get in touch.
 
 
 <!--My recent research focuses on symmetries in neural networks, as well as their impact on optimization, loss landscapes, deep learning theory, and applications. For an overview, see our TMLR survey paper, [Symmetry in Neural Network Parameter Spaces](https://www.arxiv.org/abs/2506.13018).-->
@@ -24,16 +22,28 @@ For an introduction to the symmetry side of this work, see our TMLR survey, [Sym
 
 <h3 style="color:gray;"> Conference </h3>
 
+* **Discovering Symmetries in Neural Network Parameter Spaces** <br>
+<u>Bo Zhao</u>, Nima Dehmamy, Robin Walters, Rose Yu <br>
+*International Conference on Learning Representations (ICLR)*, 2027 <br>
+[[arXiv]](https://arxiv.org/abs/2609.33527)
+
+* **MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models** <br>
+Luca Zhou, <u>Bo Zhao</u>, Rose Yu, Emanuele Rodolà, Roberto Dessì <br>
+*International Conference on Learning Representations (ICLR)*, 2027 <br>
+[[arXiv]](https://arxiv.org/abs/2609.33431)
+
 * **Emergence of Hierarchical Emotion Organization in Large Language Models** <br>
 Maya Okawa\*, <u>Bo Zhao</u>\*, Eric J. Bigelow, Rose Yu, Tomer Ullman, Ekdeep Singh Lubana, Hidenori Tanaka <br>
 *International Conference on Machine Learning (ICML)*, 2026 <br>
 [[arXiv]](https://arxiv.org/abs/2507.10599)
+[[code]](https://github.com/phys-ai/Emotion-Hierarchy-LLMs)
 [[blog]](https://b-zhao.github.io/blog/hierarchical-emotion-in-llm)
 
 * **Demystifying Mergeability: Interpretable Properties to Predict Model Merging Success** <br>
 Luca Zhou, <u>Bo Zhao</u>, Rose Yu, Emanuele Rodolà <br>
 *International Conference on Machine Learning (ICML)*, 2026 <br>
 [[arXiv]](https://arxiv.org/abs/2601.22285)
+[[code]](https://github.com/Rose-STL-Lab/demystifying-mergeability)
 
 * **Understanding Mode Connectivity via Parameter Space Symmetry** <br>
 <u>Bo Zhao</u>, Nima Dehmamy, Robin Walters, Rose Yu <br>
@@ -79,7 +89,6 @@ Peter Eckmann, Kunyang Sun, <u>Bo Zhao</u>, Mudong Feng, Michael Gilson, Rose Yu
 [[paper]](https://proceedings.mlr.press/v162/eckmann22a.html)
 [[code]](https://github.com/Rose-STL-Lab/LIMO)
 [[video]](https://slideslive.com/38983948/limo-latent-inceptionism-for-targeted-molecule-generation)
-[[website]](http://limo-aimd.com)
 
 * **Concentric Spherical Neural Network for 3D Representation Learning** <br>
 James Fox, <u>Bo Zhao</u>, Beatriz Gonzalez Del Rio, Sivasankaran Rajamanickam, Rampi Ramprasad, Le Song <br>
@@ -115,20 +124,10 @@ Gregory A. Fields, Samuel F. Cieszynski, <u>Bo Zhao</u>, Kidan A. Tadesse,  Moha
 
 <h3 style="color:gray;"> Selected preprints and workshops </h3>
 
-* **Discovering Symmetries in Neural Network Parameter Spaces** <br>
-<u>Bo Zhao</u>, Nima Dehmamy, Robin Walters, Rose Yu <br>
-*ArXiv preprint arXiv:2609.33527* <br>
-[[arXiv]](https://arxiv.org/abs/2609.33527)
-
 * **A Survey of Weight Space Learning: Understanding, Representation, and Generation** <br>
 Xiaolong Han, Zehong Wang, <u>Bo Zhao</u>, Binchi Zhang, Jundong Li, Damian Borth, Rose Yu, Haggai Maron, Yanfang Ye, Lu Yin, Ferrante Neri <br>
 *ArXiv preprint arXiv: 2603.10090* <br>
 [[arXiv]](https://arxiv.org/abs/2603.10090)
-
-* **MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models** <br>
-Luca Zhou, <u>Bo Zhao</u>, Rose Yu, Emanuele Rodolà, Roberto Dessì <br>
-*ArXiv preprint arXiv: 2609.33431* <br>
-[[arXiv]](https://arxiv.org/abs/2609.33431)
 
 <!--* **Improving Learning to Optimize Using Parameter Symmetries** <br>
 Guy Zamir, Aryan Dokania, <u>Bo Zhao</u>, Rose Yu <br>
@@ -136,14 +135,14 @@ Guy Zamir, Aryan Dokania, <u>Bo Zhao</u>, Rose Yu <br>
 [[arXiv]](https://arxiv.org/abs/2504.15399)
 [[code]](https://github.com/Rose-STL-Lab/L2O-Symmetry)-->
 
+* **Optimizing Reasoning Efficiency through Prompt Difficulty Prediction** <br>
+<u>Bo Zhao</u>, Berkcan Kapusuzoglu, Kartik Balasubramaniam, Sambit Sahu, Supriyo Chakraborty, Genta Indra Winata <br>
+*Workshop on Efficient Reasoning* at NeurIPS 2025 <br>
+[[arXiv]](https://arxiv.org/abs/2511.03808)
+
 * **Data-Free Transformer Quantization Using Parameter-Space Symmetry** <br>
 Lucas Laird, <u>Bo Zhao</u>, Rose Yu, Robin Walters <br>
 *Workshop on High-dimensional Learning Dynamics (HiLD)* at ICML 2025 <br>
-
-<!--* **Optimizing Reasoning Efficiency through Prompt Difficulty Prediction** <br>
-<u>Bo Zhao</u>, Berkcan Kapusuzoglu, Kartik Balasubramaniam, Sambit Sahu, Supriyo Chakraborty, Genta Indra Winata <br>
-*Workshop on Efficient Reasoning* at NeurIPS 2025 <br>
-[[arXiv]](https://arxiv.org/abs/2511.03808)-->
 
 
 <!-- Upcoming talks

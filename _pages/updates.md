@@ -1,5 +1,6 @@
 ---
 title: ""
+browser_title: "Bo Zhao - Updates"
 permalink: /updates
 sitemap: false
 author_profile: true
@@ -8,7 +9,13 @@ author_profile: true
 Updates
 ======
 
-2026-10 Upcoming talk at SIAM Conference on Mathematics of Data Science, Minisymposium on Geometric and Algebraic Foundations of Deep Learning, Salt Lake City, Nov. 18, 2026.
+2026-12 Two papers accepted at ICLR 2027: <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; • 
+[Discovering Symmetries in Neural Network Parameter Spaces](https://arxiv.org/abs/2609.33527) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; • 
+[MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models](https://arxiv.org/abs/2609.33431)
+
+2026-11 Upcoming talk at SIAM Conference on Mathematics of Data Science, Minisymposium on Geometric and Algebraic Foundations of Deep Learning, Salt Lake City, Nov. 18, 2026.
 
 2026-08 We are organizing the [Workshop on Neural Network Artifacts as a New Data Modality](https://artifactsasdata.org) at NeurIPS 2026. Join us in Paris!
 

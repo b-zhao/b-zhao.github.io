@@ -1,5 +1,6 @@
 ---
 title: ""
+browser_title: "Bo Zhao - Join Us"
 permalink: /prospective-students
 sitemap: false
 author_profile: true
@@ -8,15 +9,14 @@ author_profile: true
 Join Us
 ====================
 
-Thank you for your interest in joining our group! 
+Thank you for your interest in joining us! 
 
 
 ### PhD Applicants
 
-I am recruiting 1-2 PhD students to join my group at the City University of Hong Kong in Fall 2027. 
+I am recruiting 1-2 PhD students to join our group at the City University of Hong Kong in Fall 2027. 
 
-Please email me your CV and research statement. A transcript is optional. Please use my [CityU email address](mailto:bo.zhao@cityu.edu.hk), and put "CityU PhD Application [Your name] - Bo" as the email subject.
-
+Please email me your research statement (up to two pages) and CV. A transcript is optional. Please use my [CityU email address](mailto:bo.zhao@cityu.edu.hk), and put "CityU PhD Application [Your name] - Bo" as the email subject. Applications will be reviewed on a rolling basis. 
 
 
 ### Master’s and Undergraduate Students
